@@ -40,8 +40,8 @@ proptest = "1"
 # So `tests/legacy_append_json.rs` reproduces subql's encoder exactly, at its versions.
 postcard = { version = "1.1", default-features = false, features = ["alloc"] }
 serde = { version = "1.0", default-features = false, features = ["alloc"] }
-testcontainers = { version = "0.27", features = ["blocking"] }
-testcontainers-modules = { version = "0.15", features = ["postgres", "blocking"] }
+testcontainers = { version = "0.29", features = ["blocking"] }
+testcontainers-modules = { version = "0.16", features = ["postgres", "blocking"] }
 
 [features]
 default = []

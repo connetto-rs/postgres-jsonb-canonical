@@ -1,0 +1,3 @@
+[advisories]
+# `chrono` sits in the lockfile only through `serde_with` weak features and is never built (rust-lang/cargo#10801).
+ignore = ["RUSTSEC-2026-0543"]
